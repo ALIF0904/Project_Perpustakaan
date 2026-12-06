@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | E-Library (BW)</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #eee;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      height: 100vh;
+      background-color: #222;
+      color: #fff;
+      position: fixed;
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar h3 {
+      text-align: center;
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .sidebar .admin-info {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .sidebar .admin-info img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+    }
+
+    .sidebar .admin-info span {
+      display: block;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .sidebar nav a {
+      display: block;
+      padding: 12px 20px;
+      color: #ddd;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .sidebar nav a:hover {
+      background-color: #444;
+    }
+
+    .sidebar .section-title {
+      font-size: 12px;
+      padding: 10px 20px;
+      color: #aaa;
+      text-transform: uppercase;
+    }
+
+    /* Header */
+    .header {
+      height: 50px;
+      background-color: #444;
+      margin-left: 220px;
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      font-size: 18px;
+      justify-content: space-between;
+    }
+
+    /* Main Content */
+    .main {
+      margin-left: 220px;
+      padding: 20px;
+    }
+
+    .main h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 200px;
+      padding: 20px;
+      color: #fff;
+      border-radius: 8px;
+      position: relative;
+      background-color: #555;
+    }
+
+    .card .title {
+      font-size: 16px;
+      color: #eee;
+    }
+
+    .card .value {
+      font-size: 28px;
+      margin: 5px 0;
+      color: #fff;
+    }
+
+    .card .more-info {
+      position: absolute;
+      bottom: 10px;
+      right: 20px;
+      font-size: 12px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h3>E-Library</h3>
+    <div class="admin-info">
+      <img src="https://via.placeholder.com/60" alt="Admin">
+      <span>instansi</span>
+      <small>Administrator</small>
+    </div>
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Kelola Data</a>
+      <a href="#">Sirkulasi</a>
+      <a href="#">Log Data</a>
+      <a href="#">Laporan</a>
+      <div class="section-title">Setting</div>
+      <a href="#">Pengguna Sistem</a>
+      <a href="#">Logout</a>
+    </nav>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    Dashboard Administrator
+    <div>E-Library</div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="cards">
+      <div class="card">
+        <div class="value">1</div>
+        <div class="title">Buku</div>
+        <div class="more-info">More info ⓘ</div>
+      </div>
+      <div class="card">
+        <div class="value">1</div>
+        <div class="title">Anggota</div>
+        <div class="more-info">More info ⓘ</div>
+      </div>
+      <div class="card">
+        <div class="value">0</div>
+        <div class="title">Sirkulasi yang sedang berjalan</div>
+        <div class="more-info">More info ⓘ</div>
+      </div>
+      <div class="card">
+        <div class="value">0</div>
+        <div class="title">Laporan Sirkulasi</div>
+        <div class="more-info">More info ⓘ</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
