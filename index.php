@@ -294,7 +294,7 @@ include "inc/koneksi.php";
 					?>
 
 					<li>
-						<a href="logout.php" onclick="return confirm('Anda yakin keluar dari aplikasi ?')">
+						<a href="logout.php" onclick="return konfirmasiLogout(event)">
 							<i class="fa fa-sign-out"></i>
 							<span>Logout</span>
 							<span class="pull-right-container"></span>
@@ -318,7 +318,7 @@ include "inc/koneksi.php";
 					$hal = $_GET['page'];
 
 					switch ($hal) {
-							//Klik Halaman Home Pengguna
+						//Klik Halaman Home Pengguna
 						case 'admin':
 							include "home/admin.php";
 							break;
@@ -326,7 +326,7 @@ include "inc/koneksi.php";
 							include "home/petugas.php";
 							break;
 
-							//Pengguna
+						//Pengguna
 						case 'MyApp/data_pengguna':
 							include "admin/pengguna/data_pengguna.php";
 							break;
@@ -341,7 +341,7 @@ include "inc/koneksi.php";
 							break;
 
 
-							//agt
+						//agt
 						case 'MyApp/data_agt':
 							include "admin/agt/data_agt.php";
 							break;
@@ -362,7 +362,7 @@ include "inc/koneksi.php";
 							break;
 
 
-							//buku
+						//buku
 						case 'MyApp/data_buku':
 							include "admin/buku/data_buku.php";
 							break;
@@ -376,7 +376,7 @@ include "inc/koneksi.php";
 							include "admin/buku/del_buku.php";
 							break;
 
-							//sirkul
+						//sirkul
 						case 'data_sirkul':
 							include "admin/sirkul/data_sirkul.php";
 							break;
@@ -390,7 +390,7 @@ include "inc/koneksi.php";
 							include "admin/sirkul/kembali.php";
 							break;
 
-							//log
+						//log
 						case 'log_pinjam':
 							include "admin/log/log_pinjam.php";
 							break;
@@ -398,7 +398,7 @@ include "inc/koneksi.php";
 							include "admin/log/log_kembali.php";
 							break;
 
-							//laporan
+						//laporan
 						case 'laporan_sirkulasi':
 							include "admin/laporan/laporan_sirkulasi.php";
 							break;
@@ -408,7 +408,7 @@ include "inc/koneksi.php";
 
 
 
-							//default
+						//default
 						default:
 							echo "<center><br><br><br><br><br><br><br><br><br>
 				  <h1> Halaman tidak ditemukan !</h1></center>";
@@ -445,11 +445,11 @@ include "inc/koneksi.php";
 
 		<!-- jQuery 2.2.3 -->
 		<script src="plugins/jQuery/jquery-2.2.3.min.js"></script>
-			 
+
 		<!--Bootstrap 3.3.6 -->
-			
-		<script src = "bootstrap/js/bootstrap.min.js"></script>
-		
+
+		<script src="bootstrap/js/bootstrap.min.js"></script>
+
 
 		<script src="plugins/select2/select2.full.min.js"></script>
 		<!-- DataTables -->
@@ -487,6 +487,28 @@ include "inc/koneksi.php";
 				//Initialize Select2 Elements
 				$(".select2").select2();
 			});
+		</script>
+		<script>
+			function konfirmasiLogout(event) {
+				event.preventDefault();
+
+				Swal.fire({
+					title: 'Konfirmasi Logout',
+					text: 'Apakah Anda yakin ingin keluar dari aplikasi?',
+					icon: 'warning',
+					showCancelButton: true,
+					confirmButtonColor: '#d33',
+					cancelButtonColor: '#3085d6',
+					confirmButtonText: 'Ya, Logout',
+					cancelButtonText: 'Batal'
+				}).then((result) => {
+					if (result.isConfirmed) {
+						window.location.href = 'logout.php';
+					}
+				});
+
+				return false;
+			}
 		</script>
 </body>
 

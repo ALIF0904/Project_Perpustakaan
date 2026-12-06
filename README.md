@@ -1,41 +1,105 @@
-# E-Library
-Aplikasi Perpustakaan Berbasis Website
+# E-Library SMPN 3 Pekalongan
+
+## Deskripsi
+E-Library SMPN 3 Pekalongan merupakan aplikasi sistem informasi perpustakaan berbasis web yang dikembangkan untuk membantu pengelolaan administrasi perpustakaan sekolah, mulai dari pengelolaan buku, anggota, hingga transaksi peminjaman dan pengembalian.
+
+## Fitur Utama
+- **Dashboard** – Menampilkan ringkasan informasi perpustakaan.
+- **Manajemen Buku** – Mengelola data buku dan stok buku.
+- **Manajemen Anggota** – Mengelola data anggota perpustakaan.
+- **Sirkulasi Buku** – Mengelola transaksi peminjaman dan pengembalian.
+- **Perpanjangan Peminjaman** – Memfasilitasi perpanjangan masa peminjaman.
+- **Riwayat Sirkulasi** – Menyimpan data transaksi pengembalian.
+- **Laporan Sirkulasi** – Menampilkan dan mencetak laporan transaksi.
+
+## Teknologi yang Digunakan
+- PHP Native
+- MySQL
+- HTML, CSS, dan JavaScript
+- Bootstrap
+- AdminLTE
+- jQuery
+- Laragon sebagai local development environment
+
+## Persyaratan
+- PHP
+- MySQL atau MariaDB
+- Laragon atau XAMPP
+- Browser
+
+## Cara Instalasi dan Menjalankan
+
+1. Clone repository:
+   ```bash
+   git clone https://github.com/ALIF0904/Project_Perpustakaan.git
+   ```
+
+2. Pindahkan folder project ke:
+   ```text
+   C:\laragon\www\
+   ```
+
+3. Jalankan Laragon dan aktifkan Apache serta MySQL.
+
+4. Buka phpMyAdmin melalui:
+   ```text
+   http://localhost/phpmyadmin
+   ```
+
+5. Buat database sesuai konfigurasi pada file koneksi aplikasi.
+
+6. Import file database SQL yang disediakan.
+
+7. Sesuaikan konfigurasi database pada:
+   ```text
+   inc/koneksi.php
+   ```
+
+8. Jalankan aplikasi melalui browser:
+   ```text
+   http://localhost/perpustakaan-main/
+   ```
+
+## Developer
+Moh. Fachri Alif
+
 
 * Tampilan Login
 
 Login dengan
 username : admin
-password : 123
+password : admin
 
-![image](https://user-images.githubusercontent.com/70128349/224609996-27b04aa3-a9bd-4f7b-9dc7-097aff858b39.png)
+![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/ec328cbe35f4a904423fdd80145670c5d7cbefbb/Screenshots/Login.png)
 
 
 * Tampilan Dashboard
 
- ![image](https://user-images.githubusercontent.com/70128349/224610261-0da4f00d-57a2-43f8-bbcd-d5c67b43b9ca.png)
+ ![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/84a85d8d43a5517a50616dcc20dba96d8d87f942/Screenshots/Dashboard.png)
 
  
 * Tampilan Data Buku
 
-![image](https://user-images.githubusercontent.com/70128349/224611064-dd975f59-8783-4f5d-ba20-7bff3a2a112c.png)
-![image](https://user-images.githubusercontent.com/70128349/224611147-08ef3171-0481-4810-a3d7-6638112ccdcf.png)
+![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/84a85d8d43a5517a50616dcc20dba96d8d87f942/Screenshots/Data%20Buku.png)
+![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/84a85d8d43a5517a50616dcc20dba96d8d87f942/Screenshots/Tambah%20Buku.png)
 
 
 
 * Tampilan Data Anggota
 
-![image](https://user-images.githubusercontent.com/70128349/224611203-e79e5954-9e59-4447-953c-1fc5b6ad3eb7.png)
-![image](https://user-images.githubusercontent.com/70128349/224611231-bd6ca70d-bd60-4383-aa47-7aad52cc87b8.png)
-![image](https://user-images.githubusercontent.com/70128349/224611272-f6b8a004-6a7f-455b-99da-eec757090f18.png)
-![image](https://user-images.githubusercontent.com/70128349/224611361-f3681ef2-2a83-4e9b-b79c-bf02f7c1f6d0.png)
+![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/84a85d8d43a5517a50616dcc20dba96d8d87f942/Screenshots/Data%20Anggota.png)
+![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/84a85d8d43a5517a50616dcc20dba96d8d87f942/Screenshots/Tambah%20Anggota.png)
+![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/84a85d8d43a5517a50616dcc20dba96d8d87f942/Screenshots/Print%20Anggota.png)
+
 
 
 * Tampilan Sirkulasi
 
-![image](https://user-images.githubusercontent.com/70128349/224611440-718a7223-9c61-4e3a-983b-b68c0c1c46f5.png)
+![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/84a85d8d43a5517a50616dcc20dba96d8d87f942/Screenshots/Sirkulasi.png)
+![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/84a85d8d43a5517a50616dcc20dba96d8d87f942/Screenshots/Tambah%20Sirkulasi.png)
 
 
 * Tampilan Laporan Sirkulasi
 
 ![image](https://user-images.githubusercontent.com/70128349/224611522-ec88068a-0dc8-4d3f-8485-a9e880036f2e.png)
-![image](https://user-images.githubusercontent.com/70128349/224611568-c2124680-ff66-4358-971d-15ff7585e94c.png)
+![image](https://github.com/ALIF0904/Project_Perpustakaan/blob/84a85d8d43a5517a50616dcc20dba96d8d87f942/Screenshots/Print%20Sirkulasi.png)
